@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{165ACDD9-9135-46F4-A7A5-23908130EFED}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LG_CustomerDataService</RootNamespace>
+    <AssemblyName>LG-CustomerDataService</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Implimentation\APPMasterDataService.cs" />
+    <Compile Include="Implimentation\LoyaltyPointDataService.cs" />
+    <Compile Include="Implimentation\MasterMaintenanceDataService.cs.cs" />
+    <Compile Include="Implimentation\NotificationManagementDataService.cs" />
+    <Compile Include="Implimentation\ReportManagementDataService.cs" />
+    <Compile Include="Implimentation\ServiceManagmentDataService.cs" />
+    <Compile Include="Implimentation\UserMaintenanceDataService.cs" />
+    <Compile Include="Implimentation\UserManagementDataService.cs" />
+    <Compile Include="Interface\IAPPMasterDataService.cs" />
+    <Compile Include="Interface\ILoyaltyPointDataService.cs" />
+    <Compile Include="Interface\IMasterMaintenanceDataService.cs" />
+    <Compile Include="Interface\INotificationManagementDataService.cs" />
+    <Compile Include="Interface\IReportManagementDataService.cs" />
+    <Compile Include="Interface\IServiceManagmentDataService.cs" />
+    <Compile Include="Interface\IUserMaintenanceDataService.cs" />
+    <Compile Include="Interface\IUserManagementDataService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\Customer-ConnectDataProvider\Customer-ConnectDataProvider.csproj">
+      <Project>{3855f453-848a-48ad-86f8-d4b0a514e7b4}</Project>
+      <Name>Customer-ConnectDataProvider</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer-ConnectModel\Customer-ConnectModel.csproj">
+      <Project>{37eeba52-2b0a-4268-8604-7f717ab264b8}</Project>
+      <Name>Customer-ConnectModel</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

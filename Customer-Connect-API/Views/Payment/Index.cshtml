@@ -1,0 +1,152 @@
+﻿@{
+    Layout = null;
+}
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+@if (ViewBag.result == "Success")
+{
+    <div class="payment-wrapper">
+        <div class="payment-Div">
+            <img src="~/Upload/Images/tick-gif.gif" class="sucess-img">
+            <h3 class='payment-heading'>Success</h3>
+            <h4 class='payment-value'> &#8360; @ViewBag.AMOUNT </h4>
+            <p class='payment-line'>Your payment has been recieved.</p>
+            <span class='refno2 green'>@ViewBag.dateon </span>
+            <span class='ordId'><b>Order ID</b><br>@ViewBag.orderid</span>
+            <span class='refno'><b>Ref No.</b> <br>@ViewBag.refno</span>
+            <span class='refno'><b>Result</b> <br>@ViewBag.result</span>
+        </div>
+    </div>
+}
+
+else
+{
+    <div class="payment-wrapper">
+        <div class="payment-Div">
+            <img src="~/Upload/Images/failed-gif.gif" class="failed-img">
+            <h3 class="payment-heading2">Failed</h3>
+            <h4 class='payment-value'> &#8360; @ViewBag.AMOUNT </h4>
+            <p class="payment-line">Your transaction has been failed.</p>
+            <span class='refno2 red'>@ViewBag.dateon </span>
+            <span class='ordId'><b>Order ID</b><br>@ViewBag.orderid</span>
+            <span class='refno'><b>Ref No.</b> <br>@ViewBag.refno</span>
+            <span class='refno'><b>Result</b> <br>@ViewBag.result</span>
+        </div>
+    </div>
+
+
+}
+
+<style>
+
+    body {
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    .sucess-img {
+        width: 80px;
+        max-width: 80px;
+    }
+
+    .mt-0 {
+        margin-top: 0;
+    }
+
+    .payment-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 95vh;
+    }
+
+    .payment-Div {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .payment-heading {
+        margin: 5px 0 0;
+        font-size: 20px;
+        color: #49b848;
+        letter-spacing: 0.5px;
+    }
+
+    .payment-heading2 {
+        margin: 5px 0 0;
+        font-size: 20px;
+        color: #ff4d4d;
+    }
+
+    .failed-img {
+        width: 100px;
+        max-width: 100px;
+    }
+
+    .payment-line {
+        margin: 5px 0 5px;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .payment-value {
+        margin: 5px 0 0;
+        font-size: 27px;
+        color: #222;
+        letter-spacing: 0.5px;
+    }
+
+    .refno {
+        font-weight: 500;
+        color: #535151;
+        letter-spacing: 0.5px;
+        font-size: 14px;
+        display: inline-block;
+        width: 100%;
+        padding: 12px 0;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        margin-top: 10px;
+    }
+
+    .ordId {
+        font-weight: 500;
+        color: #535151;
+        letter-spacing: 0.5px;
+        font-size: 14px;
+        display: inline-block;
+        width: 100%;
+        border: 1px solid #ccc;
+        padding: 12px 0 12px;
+        margin-top: 15px;
+        border-radius: 3px;
+    }
+
+    .refno2 {
+        font-weight: 600;
+        color: #535151;
+        letter-spacing: 0.5px;
+        font-size: 14px;
+        display: inline-block;
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .text-left {
+        text-align: left;
+    }
+
+    b {
+        color: #000;
+        font-size: 14px;
+    }
+
+    .green {
+        color: #49b848;
+    }
+
+    .red {
+        color: #ff4d4d;
+    }
+</style>

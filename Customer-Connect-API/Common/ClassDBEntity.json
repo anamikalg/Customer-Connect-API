@@ -1,0 +1,47 @@
+﻿{
+  "ClassDBEntity": {
+
+    "NotificationManagement": {
+      "Filters": [
+        {
+          "Display": "Notification Id",
+          "Value": "REC_ID"
+        },
+        {
+          "Display": "Type",
+          "Value": "NOTI_TYPE"
+        }
+      ],
+      "Sort": [
+        {
+          "Display": "Notification Id",
+          "Value": "REC_ID"
+        },
+        {
+          "Display": "Type",
+          "Value": "NOTI_TYPE"
+        },
+        {
+          "Display": "Subject",
+          "Value": "SUBJECT"
+        },
+        {
+          "Display": "Msg",
+          "Value": "MSG"
+        },
+        {
+          "Display": "From Date",
+          "Value": "DATE_FROM"
+        },
+        {
+          "Display": "To Date",
+          "Value": "DATE_TO"
+        }
+      ]
+    }
+
+
+  }
+}
+
+

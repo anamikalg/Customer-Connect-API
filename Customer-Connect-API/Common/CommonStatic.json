@@ -1,0 +1,35 @@
+﻿{
+  "CommonStaticData": {
+
+    "StaticUrl": {
+      "TermCondition": "https://www.lg.com/in/service-app-tnc/",
+      "PrivacyPolicy": "https://www.lg.com/in/privacy",
+      "ServiceLocator": "https://www.lg.com/in/support/locate-repair-center",
+      "TroubleshootGuide": "https://www.lg.com/in/support/product-support/troubleshoot/",
+      "ProductUserManual": "https://www.lg.com/in/support/manuals?csSalesCode=",
+      "AppLink": "http://3.7.131.56/download/LG/LGCA/UAT/LGCustomer.apk",
+      "Accessories and Product": "https://www.lg.com/in/support/parts-accessories/",
+      "PlayStoreAppLink": "https://play.google.com/store/apps/details?id=com.lgeil.serviceindia",
+      "AppleStoreAppLink": "https://apps.apple.com/in/app/lg-india/id6749448234",
+      "AMCInvoiceDownload": "http://lgdealernetplus.com/WhatsAppAmc/LoginForm",
+      "AMCPlanPrice": "https://www.lg.com/in/support/warranty-terms/"
+    },
+
+    "SocialUrl": {
+      "Facebook": "https://www.facebook.com/LGIndiaPage/",
+      "Twitter": "https://twitter.com/LGIndia?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
+      "Instagram": "https://www.instagram.com/lg_india/?hl=en",
+      "Linkedin": "https://in.linkedin.com/company/lgindia",
+      "LGService": "https://www.lg.com/in",
+      "LGChat": "https://lg-chatbot.com/web/il?locale=en_IN"
+    },
+
+    "StaticString": {
+      "FAQImpressionFeedback": "Was the Information been useful for FAQ's ",
+      "TroubleshootImpressionFeedback": "Was the Information been useful for Troubleshooting Guide",
+      "FeedbackReminderDailogMsg": "Your service feedback is pending, Please share with us.",
+      "SubscriptionSlogan": "LG cares for you, You only enjoy it !"
+    },
+    "LastUpdated": "2025-03-20" //used for flag 1/0 for check for 2 months from this date
+  }
+}
